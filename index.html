@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+
+<!-- LOGIN PAGE -->
+<div class="page" id="login-page">
+  <div class="card">
+    <div class="brand"><div class="brand-dot"></div>Fon City Tickets</div>
+    <h1>Welcome<br>back.</h1>
+    <p class="subtitle">Sign in to access your ticket.</p>
+
+    <div class="field">
+      <label>Email address</label>
+      <input type="email" id="email" placeholder="you@example.com" value="zaneleliz@gmail.com" />
+    </div>
+
+    <div class="field">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="••••••••" value="Zanelle123" />
+    </div>
+
+    <button class="btn" onclick="doLogin()">
+      Sign in
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <p class="forgot"><a href="#">Forgot password?</a></p>
+  </div>
+</div>
+
+<!-- QR CODE PAGE -->
+<div class="page hidden" id="qr-page">
+  <div class="card animate-in">
+    <div class="brand"><div class="brand-dot"></div>Secure Portal</div>
+
+    <div class="success-tag">
+      <div class="success-dot"></div>
+      Authenticated
+    </div>
+
+    <h1>Your<br>access code.</h1>
+
+    <div class="qr-wrapper">
+      <div class="qr-corner tl"></div>
+      <div class="qr-corner tr"></div>
+      <div class="qr-corner bl"></div>
+      <div class="qr-corner br"></div>
+      <div id="qrcode"></div>
+    </div>
+
+    <div id="user-display"></div>
+    <p class="qr-label">Scan to verify identity</p>
+
+    <button class="btn back-btn" onclick="goBack()">
+      ← Sign out
+    </button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
